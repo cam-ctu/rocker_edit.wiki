@@ -1,6 +1,6 @@
 e6ac1cd18074
 ================
-2024-12-20 17:17:27 UTC
+2024-12-21 11:18:11 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ e6ac1cd18074
   - [R packages](#r-packages)
 
 *This report was generated from
-[`be0247b`](https://github.com/rocker-org/rocker-versioned2/tree/be0247b4eb3c9676b9d49f945e0ef8f5aa8af6c9),
+[`680cd60`](https://github.com/rocker-org/rocker-versioned2/tree/680cd60ebec85f3fc68dbf7beee54a6eb7defc1e),
 and based on the amd64 architecture image.*
 
 ## Image info
