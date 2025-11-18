@@ -1,6 +1,6 @@
 History of published images
 ================
-2025-06-16 08:31:20 UTC
+2025-11-18 09:42:25 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -10,7 +10,7 @@ wiki](https://github.com/rocker-org/rocker/wiki) and [the Rocker Project
 website](https://www.rocker-project.org/).
 
 *This page was generated from
-[`d16d04c`](https://github.com/rocker-org/rocker-versioned2/tree/d16d04c95e7523f18b9db070c47b2d6f80550bca).*
+[`d6c73fc`](https://github.com/rocker-org/rocker-versioned2/tree/d6c73fc3c85e9f8d85f0aa188480447c6bf9d3ae).*
 
 ## Active tagged images
 
@@ -23,9 +23,9 @@ Click on the ID to see detailed information about each image.
 
 | R | ImageName | RepoTags | ID | CreatedTime |
 |:---|:---|:---|:---|:---|
-| 4.5.1 | shug0131/cctu | `shug0131/cctu:4.5.1`<br/>`ghcr.io/cam-ctu/cctu:4.5.1`<br/>`shug0131/cctu:4.5`<br/>`ghcr.io/cam-ctu/cctu:4.5`<br/>`shug0131/cctu:4`<br/>`ghcr.io/cam-ctu/cctu:4`<br/>`shug0131/cctu:latest`<br/>`ghcr.io/cam-ctu/cctu:latest` | [38bd64e70988](./cctu_38bd64e70988) | 2025-06-16 08:03:54 |
-| 4.5.0 | shug0131/cctu | `shug0131/cctu:4.5.0`<br/>`ghcr.io/cam-ctu/cctu:4.5.0` | [5125a22e5fe1](./cctu_5125a22e5fe1) | 2025-06-16 08:20:05 |
-| 4.4.3 | shug0131/cctu | `shug0131/cctu:4.4.3`<br/>`ghcr.io/cam-ctu/cctu:4.4.3`<br/>`shug0131/cctu:4.4`<br/>`ghcr.io/cam-ctu/cctu:4.4` | [b63f9bac4c8b](./cctu_b63f9bac4c8b) | 2025-06-16 08:22:52 |
+| 4.5.2 | shug0131/cctu | `shug0131/cctu:4.5.2`<br/>`ghcr.io/cam-ctu/cctu:4.5.2`<br/>`shug0131/cctu:4.5`<br/>`ghcr.io/cam-ctu/cctu:4.5`<br/>`shug0131/cctu:4`<br/>`ghcr.io/cam-ctu/cctu:4`<br/>`shug0131/cctu:latest`<br/>`ghcr.io/cam-ctu/cctu:latest` | [14a8d6e0bd39](./cctu_14a8d6e0bd39) | 2025-11-18 09:20:29 |
+| 4.5.1 | shug0131/cctu | `shug0131/cctu:4.5.1`<br/>`ghcr.io/cam-ctu/cctu:4.5.1` | [caa6646b1ec5](./cctu_caa6646b1ec5) | 2025-11-18 09:27:25 |
+| 4.4.3 | shug0131/cctu | `shug0131/cctu:4.4.3`<br/>`ghcr.io/cam-ctu/cctu:4.4.3`<br/>`shug0131/cctu:4.4`<br/>`ghcr.io/cam-ctu/cctu:4.4` | [93b8cb82a84a](./cctu_93b8cb82a84a) | 2025-11-18 09:34:51 |
 
 </div>
 
@@ -51,6 +51,7 @@ HEAD of the repository.)
 
 | RepoTags | ID | CreatedTime |
 |:---|:---|:---|
+| `shug0131/cctu:4.5.0`<br/>`ghcr.io/cam-ctu/cctu:4.5.0` | 5125a22e5fe1 | 2025-06-16 08:20:05 |
 | `shug0131/cctu:4.4.2`<br/>`ghcr.io/cam-ctu/cctu:4.4.2` | 8dc6b701c004 | 2025-03-03 09:48:15 |
 | `shug0131/cctu:4.4.1`<br/>`ghcr.io/cam-ctu/cctu:4.4.1` | e6ac1cd18074 | 2024-12-17 16:58:34 |
 
