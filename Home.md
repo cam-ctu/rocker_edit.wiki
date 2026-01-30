@@ -1,6 +1,6 @@
 History of published images
 ================
-2025-11-18 09:42:25 UTC
+2026-01-30 13:12:52 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -10,7 +10,7 @@ wiki](https://github.com/rocker-org/rocker/wiki) and [the Rocker Project
 website](https://www.rocker-project.org/).
 
 *This page was generated from
-[`d6c73fc`](https://github.com/rocker-org/rocker-versioned2/tree/d6c73fc3c85e9f8d85f0aa188480447c6bf9d3ae).*
+[`67c3adb`](https://github.com/rocker-org/rocker-versioned2/tree/67c3adb1b5fbe329de24aeca41ddff720be42bf2).*
 
 ## Active tagged images
 
@@ -23,8 +23,8 @@ Click on the ID to see detailed information about each image.
 
 | R | ImageName | RepoTags | ID | CreatedTime |
 |:---|:---|:---|:---|:---|
-| 4.5.2 | shug0131/cctu | `shug0131/cctu:4.5.2`<br/>`ghcr.io/cam-ctu/cctu:4.5.2`<br/>`shug0131/cctu:4.5`<br/>`ghcr.io/cam-ctu/cctu:4.5`<br/>`shug0131/cctu:4`<br/>`ghcr.io/cam-ctu/cctu:4`<br/>`shug0131/cctu:latest`<br/>`ghcr.io/cam-ctu/cctu:latest` | [14a8d6e0bd39](./cctu_14a8d6e0bd39) | 2025-11-18 09:20:29 |
-| 4.5.1 | shug0131/cctu | `shug0131/cctu:4.5.1`<br/>`ghcr.io/cam-ctu/cctu:4.5.1` | [caa6646b1ec5](./cctu_caa6646b1ec5) | 2025-11-18 09:27:25 |
+| 4.5.2 | shug0131/cctu | `shug0131/cctu:4.5.2`<br/>`ghcr.io/cam-ctu/cctu:4.5.2`<br/>`shug0131/cctu:4.5`<br/>`ghcr.io/cam-ctu/cctu:4.5`<br/>`shug0131/cctu:4`<br/>`ghcr.io/cam-ctu/cctu:4`<br/>`shug0131/cctu:latest`<br/>`ghcr.io/cam-ctu/cctu:latest` | [cad13f1fa70b](./cctu_cad13f1fa70b) | 2026-01-30 09:34:06 |
+| 4.5.1 | shug0131/cctu | `shug0131/cctu:4.5.1`<br/>`ghcr.io/cam-ctu/cctu:4.5.1` | [46737da1765d](./cctu_46737da1765d) | 2026-01-30 10:23:42 |
 | 4.4.3 | shug0131/cctu | `shug0131/cctu:4.4.3`<br/>`ghcr.io/cam-ctu/cctu:4.4.3`<br/>`shug0131/cctu:4.4`<br/>`ghcr.io/cam-ctu/cctu:4.4` | [93b8cb82a84a](./cctu_93b8cb82a84a) | 2025-11-18 09:34:51 |
 
 </div>
