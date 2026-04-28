@@ -1,6 +1,6 @@
 1bf244c7b3b9
 ================
-2026-04-28 09:50:07 UTC
+2026-04-28 10:47:50 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -17,7 +17,7 @@ and based on the amd64 architecture image.*
 | name | value |
 |:---|:---|
 | ImageID | `sha256:1bf244c7b3b9368abc5faac007dc42a5bcb48ab080108bb5829cd9fcc76d8ce3` |
-| RepoTags | `shug0131/cctu:4.5`, `shug0131/cctu:4.5.3`, `ghcr.io/cam-ctu/cctu:4.5`, `ghcr.io/cam-ctu/cctu:4.5.3` |
+| RepoTags | `shug0131/cctu:4`, `shug0131/cctu:latest`, `ghcr.io/cam-ctu/cctu:4`, `ghcr.io/cam-ctu/cctu:latest` |
 | RepoDigests | `shug0131/cctu@sha256:e7811d09210c73eaf443b58a1a98e0a7ef8b8cc9f9f6bda887a001a0eae5e452`, `ghcr.io/cam-ctu/cctu@sha256:e7811d09210c73eaf443b58a1a98e0a7ef8b8cc9f9f6bda887a001a0eae5e452` |
 | ImageSource | <https://github.com/rocker-org/rocker-versioned2> |
 | ImageRevision | 8416e3225ec022d33a4204fbdc5da68f82bf2335 |
