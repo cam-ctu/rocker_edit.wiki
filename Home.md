@@ -1,6 +1,6 @@
 History of published images
 ================
-2026-10-30 14:16:58 UTC
+2026-10-30 14:31:44 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.\
@@ -10,7 +10,7 @@ wiki](https://github.com/rocker-org/rocker/wiki) and [the Rocker Project
 website](https://www.rocker-project.org/).
 
 *This page was generated from
-[`6437713`](https://github.com/rocker-org/rocker-versioned2/tree/64377138591a279e0c3e44bcee17703eabd64a21).*
+[`f30a19d`](https://github.com/rocker-org/rocker-versioned2/tree/f30a19d7196a76ac99ba49e07758bce8cd58a6d1).*
 
 ## Active tagged images
 
