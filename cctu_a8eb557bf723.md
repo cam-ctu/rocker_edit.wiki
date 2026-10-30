@@ -1,6 +1,6 @@
 a8eb557bf723
 ================
-2026-10-30 16:16:52 UTC
+2026-10-30 16:27:21 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -9,7 +9,7 @@ a8eb557bf723
   - [R packages](#r-packages)
 
 *This report was generated from
-[`fc78c22`](https://github.com/rocker-org/rocker-versioned2/tree/fc78c22480352599ef08f1ba32303de768733a4b),
+[`6ee3ce9`](https://github.com/rocker-org/rocker-versioned2/tree/6ee3ce95fa16391ae7f4671832b29f1dfc504bcb),
 and based on the amd64 architecture image.*
 
 ## Image info
