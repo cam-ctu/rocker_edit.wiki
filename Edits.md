@@ -1,6 +1,6 @@
 Details of Edits
 ================
-2026-11-06 08:53:38 UTC
+2026-11-06 08:59:40 UTC
 
 # Introduction
 
@@ -67,6 +67,8 @@ index 4e5a828..8535377 100755
  
  ## Add a library directory (for user-installed packages)
  mkdir -p "${R_HOME}/site-library"
+
+``````diff
 diff --git a/scripts/install_texlive.sh b/scripts/install_texlive_edit.sh
 index c76b4ac..3a4569a 100755
 --- a/scripts/install_texlive.sh
@@ -83,6 +85,8 @@ index c76b4ac..3a4569a 100755
      context \
      ec \
      epstopdf-pkg \
+
+``````diff
 diff --git a/scripts/install_verse.sh b/scripts/install_verse_edit.sh
 index b9d3504..2ff750c 100755
 --- a/scripts/install_verse.sh
@@ -96,6 +100,8 @@ index b9d3504..2ff750c 100755
  apt-get -y autoremove
  
  ## Add LaTeX, rticles and bookdown support
+
+``````diff
 diff --git a/build/reports/versions-master.Rmd b/build/reports/versions.Rmd
 index 1fe5feb..8b89d3f 100644
 --- a/build/reports/versions-master.Rmd
@@ -137,6 +143,7 @@ stored in [docker](https://registry.hub.docker.com/r/shug0131/cctu) and
 
 <!-- -->
 
+    ``````diff
     diff --git a/build/scripts/generate-args-master.R b/build/scripts/generate-args.R
     index 2e7fccf..e039577 100644
     --- a/build/scripts/generate-args-master.R
@@ -177,6 +184,8 @@ stored in [docker](https://registry.hub.docker.com/r/shug0131/cctu) and
         )
     }
 
+
+    ``````diff
     diff --git a/build/scripts/generate-bakefiles-master.R b/build/scripts/generate-bakefiles.R
     index 3739001..6f83ac5 100644
     --- a/build/scripts/generate-bakefiles-master.R
@@ -253,6 +262,8 @@ stored in [docker](https://registry.hub.docker.com/r/shug0131/cctu) and
         generate_versioned_tags()
 
       # Update cache-from
+
+    ``````diff
     diff --git a/build/scripts/generate-dockerfiles-master.R b/build/scripts/generate-dockerfiles.R
     index 90d5922..21b3874 100644
     --- a/build/scripts/generate-dockerfiles-master.R
@@ -267,6 +278,8 @@ stored in [docker](https://registry.hub.docker.com/r/shug0131/cctu) and
       )
     ) |>
       dplyr::mutate(
+
+    ``````diff
     diff --git a/build/scripts/generate-matrix-master.R b/build/scripts/generate-matrix.R
     index 8a7ea02..0d7ec8c 100644
     --- a/build/scripts/generate-matrix-master.R
@@ -279,6 +292,8 @@ stored in [docker](https://registry.hub.docker.com/r/shug0131/cctu) and
     +supported_versions |>
     +  utils::tail(2) |>
     +  write_matrix("build/matrix/latest-two.json")
+
+    ``````diff
     diff --git a/build/scripts/generate-variables-master.R b/build/scripts/generate-variables.R
     index 06d38c5..6a73b18 100644
     --- a/build/scripts/generate-variables-master.R
@@ -321,6 +336,8 @@ stored in [docker](https://registry.hub.docker.com/r/shug0131/cctu) and
     +cctu_versions() |>
     +  readr::write_tsv("build/variables/cctu-versions.tsv", na = "")
     +
+
+    ``````diff
     diff --git a/build/templates/bakefiles/main.docker-bake-master.json b/build/templates/bakefiles/main.docker-bake.json
     index c023ce1..7497077 100644
     --- a/build/templates/bakefiles/main.docker-bake-master.json
@@ -425,6 +442,8 @@ stored in [docker](https://registry.hub.docker.com/r/shug0131/cctu) and
             "org.opencontainers.image.description": "Rocker Shiny image + Tidyverse R packages. Uses version-stable image.",
             "org.opencontainers.image.base.name": "docker.io/library/ubuntu:{{ubuntu_series}}",
             "org.opencontainers.image.version": "R-{{r_version}}"
+
+    ``````diff
     diff --git a/.github/workflows_original/reports.yml b/.github/workflows/reports.yml
     index a113f2e..f5f08dc 100644
     --- a/.github/workflows_original/reports.yml
@@ -471,6 +490,8 @@ stored in [docker](https://registry.hub.docker.com/r/shug0131/cctu) and
         runs-on: ubuntu-latest
         container:
           image: rocker/tidyverse:latest
+
+    ``````diff
     diff --git a/.github/workflows_original/core.yml b/.github/workflows/core.yml
     index a86be1a..9fa5535 100644
     --- a/.github/workflows_original/core.yml
