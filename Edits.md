@@ -1,6 +1,6 @@
 Details of Edits
 ================
-2026-11-06 09:24:44 UTC
+2026-11-06 09:27:14 UTC
 
 # Introduction
 
@@ -44,7 +44,7 @@ The table gives some comments on why the edits had to happen.
 | .github/workflows_original/core.yml | .github/workflows/core.yml | restricting to cctu |
 |  | .github/workflows/latest_two.yml | historic action only run manually- use core.yml instead |
 |  | .github/workflows/core_old.yml | historic action only run manually. |
-| makefile-master | makefile | adding lines to create this file |
+| Makefile-master | Makefile | adding lines to create this file |
 | build/reports/\_Sidebar-master.md | build/reports/\_Sidebar.md | giving an extra reference to this file |
 
 </div>
@@ -733,7 +733,29 @@ index a86be1a..9fa5535 100644
 ```
 
 ``` diff
-error: Could not access 'makefile-master'
+diff --git a/Makefile-master b/Makefile
+index 415f6af..33021ce 100755
+--- a/Makefile-master
++++ b/Makefile
+@@ -87,13 +87,17 @@ report-all: $(foreach I, $(wildcard $(REPORT_SOURCE_ROOT)/*), report/$(I))
+ 
+ 
+ # Move image list to wiki and update Home.md
+-wiki-home: $(REPORT_DIR)/Versions.md $(REPORT_DIR)/_Sidebar.md
++wiki-home: $(REPORT_DIR)/Versions.md $(REPORT_DIR)/_Sidebar.md $(REPORT_DIR)/Edits.md
+    cp -r $(IMAGELIST_DIR) $(REPORT_DIR)
+    Rscript -e 'rmarkdown::render(input = "build/reports/wiki_home.Rmd", output_dir = "$(REPORT_DIR)", output_file = "Home.md")'
+ $(REPORT_DIR)/_Sidebar.md: build/reports/_Sidebar.md
+    cp $< $@
+ $(REPORT_DIR)/Versions.md: build/reports/versions.Rmd build/args/history.tsv
+    -Rscript -e 'rmarkdown::render(input = "$<", output_dir = "$(@D)", output_file = "$(@F)")'
++$(REPORT_DIR)/Edits.md: build/reports/edits.Rmd build/reports/edits.tsv
++   -Rscript -e 'rmarkdown::render(input = "$<", output_dir = "$(@D)", output_file = "$(@F)")'
++edits-page: build/reports/edits.Rmd build/reports/edits.tsv
++   -Rscript -e 'rmarkdown::render(input = "build/reports/edits.Rmd", output_dir = "$(REPORT_DIR)", output_file = "Edits.md")'
+ 
+ clean:
+    rm -r -f tmp/*
 ```
 
 ``` diff
