@@ -1,6 +1,6 @@
 Details of Edits
 ================
-2026-11-06 09:18:39 UTC
+2026-11-06 09:24:44 UTC
 
 # Introduction
 
@@ -737,5 +737,13 @@ error: Could not access 'makefile-master'
 ```
 
 ``` diff
-error: Could not access 'build/reports/_Sidebar-master.md'
+diff --git a/build/reports/_Sidebar-master.md b/build/reports/_Sidebar.md
+index 3c4723d..c9263a5 100644
+--- a/build/reports/_Sidebar-master.md
++++ b/build/reports/_Sidebar.md
+@@ -5,3 +5,4 @@ A list of the latest images and links to each reports can be found at Home.
+ ## Docs
+ 
+ - [[Versions]]: Description of some variables determined by the version of R.
++- [[Edits]]: Listing with comments of the edited files, and side-by-side comparions to the original.
 ```
