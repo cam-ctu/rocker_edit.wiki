@@ -1,6 +1,6 @@
 Details of Edits
 ================
-2026-11-06 07:47:30 UTC
+2026-11-06 08:03:38 UTC
 
 # Introduction
 
@@ -51,6 +51,8 @@ The table gives some comments on why the edits had to happen.
 # Comparison
 
 We show the detailed line by line comparison below
+
+<style>/usr/local/lib/R/site-library/diffobj/css/diffobj.css</style>
 
 <style type='text/css'>
 /* Structural CSS ------------------------------------------------------------*/
