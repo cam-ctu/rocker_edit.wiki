@@ -1,6 +1,6 @@
 Details of Edits
 ================
-2026-11-06 09:05:06 UTC
+2026-11-06 09:15:35 UTC
 
 # Introduction
 
@@ -44,7 +44,8 @@ The table gives some comments on why the edits had to happen.
 | .github/workflows_original/core.yml | .github/workflows/core.yml | restricting to cctu |
 |  | .github/workflows/latest_two.yml | historic action only run manually- use core.yml instead |
 |  | .github/workflows/core_old.yml | historic action only run manually. |
-|  | makefile | adding lines to create this file |
+| makefile-master | makefile | adding lines to create this file |
+| build/reports/\_Sidebar-master.md | build/reports/\_Sidebar.md | giving an extra reference to this file |
 
 </div>
 
@@ -729,4 +730,12 @@ index a86be1a..9fa5535 100644
      runs-on: ${{ matrix.image.runner }}
      steps:
        - uses: actions/checkout@v7
+```
+
+``` diff
+error: Could not access 'makefile-master'
+```
+
+``` diff
+error: Could not access 'build/reports/_Sidebar-master.md'
 ```
