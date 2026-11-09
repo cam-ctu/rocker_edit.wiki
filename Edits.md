@@ -1,6 +1,6 @@
 Details of Edits
 ================
-2026-11-09 05:56:19 UTC
+2026-11-09 09:25:34 UTC
 
 # Introduction
 
@@ -91,14 +91,13 @@ index c76b4ac..3a4569a 100755
 
 ``` diff
 diff --git a/scripts/install_verse.sh b/scripts/install_verse_edit.sh
-index b9d3504..2ff750c 100755
+index 990d18f..2ff750c 100755
 --- a/scripts/install_verse.sh
 +++ b/scripts/install_verse_edit.sh
-@@ -70,7 +70,7 @@ apt_install \
+@@ -70,6 +70,7 @@ apt_install \
      rasqal-utils \
      raptor2-utils
  
--apt-get remove -y systemd
 +#apt-get remove -y systemd
  apt-get -y autoremove
  
@@ -504,7 +503,7 @@ index a113f2e..f5f08dc 100644
 
 ``` diff
 diff --git a/.github/workflows_original/core.yml b/.github/workflows/core.yml
-index a86be1a..9fa5535 100644
+index e0983c6..9fa5535 100644
 --- a/.github/workflows_original/core.yml
 +++ b/.github/workflows/core.yml
 @@ -48,7 +48,7 @@ jobs:
@@ -730,6 +729,15 @@ index a86be1a..9fa5535 100644
      runs-on: ${{ matrix.image.runner }}
      steps:
        - uses: actions/checkout@v7
+@@ -294,7 +128,7 @@ jobs:
+           fi
+       - name: Login to Docker Hub
+         if: steps.available.outputs.available == 'true'
+-        uses: docker/login-action@v4.8.0
++        uses: docker/login-action@v4.7.0
+         with:
+           username: ${{ secrets.DOCKER_USER }}
+           password: ${{ secrets.DOCKER_PASSWORD }}
 ```
 
 ``` diff
