@@ -1,6 +1,6 @@
 Details of Edits
 ================
-2026-11-09 09:25:34 UTC
+2026-11-09 14:47:36 UTC
 
 # Introduction
 
@@ -28,7 +28,6 @@ The table gives some comments on why the edits had to happen.
 |:---|:---|:---|
 | scripts/install_R_source.sh | scripts/install_R_source_edit.sh | adding in test files to allow UAT downstream |
 | scripts/install_texlive.sh | scripts/install_texlive_edit.sh | adding extra text packages to make the UAT work |
-| scripts/install_verse.sh | scripts/install_verse_edit.sh | removing one line 73 as it causes errors for R4.6.2 |
 | build/reports/versions-master.Rmd | build/reports/versions.Rmd | adding text on cctu package versions |
 | build/scripts/generate-args-master.R | build/scripts/generate-args.R | adding cctu |
 | build/scripts/generate-bakefiles-master.R | build/scripts/generate-bakefiles.R | changing the user account for docker and gh image hub |
@@ -87,21 +86,6 @@ index c76b4ac..3a4569a 100755
      context \
      ec \
      epstopdf-pkg \
-```
-
-``` diff
-diff --git a/scripts/install_verse.sh b/scripts/install_verse_edit.sh
-index 990d18f..2ff750c 100755
---- a/scripts/install_verse.sh
-+++ b/scripts/install_verse_edit.sh
-@@ -70,6 +70,7 @@ apt_install \
-     rasqal-utils \
-     raptor2-utils
- 
-+#apt-get remove -y systemd
- apt-get -y autoremove
- 
- ## Add LaTeX, rticles and bookdown support
 ```
 
 ``` diff
@@ -503,7 +487,7 @@ index a113f2e..f5f08dc 100644
 
 ``` diff
 diff --git a/.github/workflows_original/core.yml b/.github/workflows/core.yml
-index e0983c6..9fa5535 100644
+index e0983c6..6f8388f 100644
 --- a/.github/workflows_original/core.yml
 +++ b/.github/workflows/core.yml
 @@ -48,7 +48,7 @@ jobs:
@@ -515,11 +499,10 @@ index e0983c6..9fa5535 100644
            if [[ "${{ github.event_name }}" == "workflow_run" ]]; then
              JSON=build/matrix/all.json
            fi
-@@ -74,34 +74,12 @@ jobs:
-           RSTUDIO=$(jq -cn --argjson normal "${RSTUDIO}" --argjson recovered "${RECOVERED}" '$normal + $recovered | unique')
+@@ -75,56 +75,11 @@ jobs:
            echo "rstudio-versions=${RSTUDIO}" >>"${GITHUB_OUTPUT}"
            echo "smoke-versions=$(jq -cn --argjson normal "${VERSIONS}" --argjson rstudio "${RSTUDIO}" '$normal + $rstudio | unique')" >>"${GITHUB_OUTPUT}"
--
+ 
 -  r-ver:
 -    if: needs.prepare.outputs.versions != '[]'
 -    needs: prepare
@@ -540,35 +523,12 @@ index e0983c6..9fa5535 100644
 -      DOCKER_PASSWORD: ${{ secrets.DOCKER_PASSWORD }}
 -
 -  rstudio:
-+      
-+  cctu:
-     needs:
-       - prepare
--      - r-ver
-     if: >-
--      !cancelled() && needs.prepare.result == 'success' &&
--      (needs.r-ver.result == 'success' || needs.r-ver.result == 'skipped') &&
--      needs.prepare.outputs.rstudio-versions != '[]'
-+      !cancelled() && needs.prepare.outputs.rstudio-versions != '[]'
-     strategy:
-       fail-fast: false
-       matrix:
-@@ -112,171 +90,27 @@ jobs:
-     uses: ./.github/workflows/core-target.yml
-     with:
-       version: ${{ matrix.version }}
--      target: rstudio
--      revision: ${{ needs.prepare.outputs.revision }}
--    secrets:
--      DOCKER_USER: ${{ secrets.DOCKER_USER }}
--      DOCKER_PASSWORD: ${{ secrets.DOCKER_PASSWORD }}
--
--  tidyverse:
 -    needs:
 -      - prepare
--      - rstudio
+-      - r-ver
 -    if: >-
--      !cancelled() && needs.rstudio.result == 'success' &&
+-      !cancelled() && needs.prepare.result == 'success' &&
+-      (needs.r-ver.result == 'success' || needs.r-ver.result == 'skipped') &&
 -      needs.prepare.outputs.rstudio-versions != '[]'
 -    strategy:
 -      fail-fast: false
@@ -580,12 +540,35 @@ index e0983c6..9fa5535 100644
 -    uses: ./.github/workflows/core-target.yml
 -    with:
 -      version: ${{ matrix.version }}
--      target: tidyverse
+-      target: rstudio
 -      revision: ${{ needs.prepare.outputs.revision }}
 -    secrets:
 -      DOCKER_USER: ${{ secrets.DOCKER_USER }}
 -      DOCKER_PASSWORD: ${{ secrets.DOCKER_PASSWORD }}
 -
+-  tidyverse:
++  cctu:
+     needs:
+       - prepare
+-      - rstudio
+     if: >-
+-      !cancelled() && needs.rstudio.result == 'success' &&
+-      needs.prepare.outputs.rstudio-versions != '[]'
++      !cancelled() && needs.prepare.outputs.rstudio-versions != '[]'
+     strategy:
+       fail-fast: false
+       matrix:
+@@ -135,148 +90,27 @@ jobs:
+     uses: ./.github/workflows/core-target.yml
+     with:
+       version: ${{ matrix.version }}
+-      target: tidyverse
++      target: cctu
+       revision: ${{ needs.prepare.outputs.revision }}
+     secrets:
+       DOCKER_USER: ${{ secrets.DOCKER_USER }}
+       DOCKER_PASSWORD: ${{ secrets.DOCKER_PASSWORD }}
+ 
 -  shiny:
 -    needs:
 -      - prepare
@@ -667,13 +650,11 @@ index e0983c6..9fa5535 100644
 -    with:
 -      version: ${{ matrix.version }}
 -      target: geospatial
-+      target: cctu
-       revision: ${{ needs.prepare.outputs.revision }}
-     secrets:
-       DOCKER_USER: ${{ secrets.DOCKER_USER }}
-       DOCKER_PASSWORD: ${{ secrets.DOCKER_PASSWORD }}
+-      revision: ${{ needs.prepare.outputs.revision }}
+-    secrets:
+-      DOCKER_USER: ${{ secrets.DOCKER_USER }}
+-      DOCKER_PASSWORD: ${{ secrets.DOCKER_PASSWORD }}
  
-+  
    smoke-test:
      if: always() && needs.prepare.result == 'success' && needs.prepare.outputs.smoke-versions != '[]'
      needs:
@@ -729,15 +710,6 @@ index e0983c6..9fa5535 100644
      runs-on: ${{ matrix.image.runner }}
      steps:
        - uses: actions/checkout@v7
-@@ -294,7 +128,7 @@ jobs:
-           fi
-       - name: Login to Docker Hub
-         if: steps.available.outputs.available == 'true'
--        uses: docker/login-action@v4.8.0
-+        uses: docker/login-action@v4.7.0
-         with:
-           username: ${{ secrets.DOCKER_USER }}
-           password: ${{ secrets.DOCKER_PASSWORD }}
 ```
 
 ``` diff
