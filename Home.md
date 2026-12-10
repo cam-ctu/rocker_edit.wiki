@@ -1,6 +1,6 @@
 History of published images
 ================
-2026-12-10 16:24:24 UTC
+2026-12-10 17:05:00 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.\
@@ -23,8 +23,8 @@ Click on the ID to see detailed information about each image.
 
 | R | ImageName | RepoTags | ID | CreatedTime |
 |:---|:---|:---|:---|:---|
-| 4.6.2 | shug0131/cctu | `shug0131/cctu:4.6.2`<br/>`ghcr.io/cam-ctu/cctu:4.6.2`<br/>`shug0131/cctu:4.6`<br/>`ghcr.io/cam-ctu/cctu:4.6`<br/>`shug0131/cctu:4`<br/>`ghcr.io/cam-ctu/cctu:4`<br/>`shug0131/cctu:latest`<br/>`ghcr.io/cam-ctu/cctu:latest` | [946db82ef2d8](./cctu_946db82ef2d8) | 2026-11-16 09:01:32 |
-| 4.6.1 | shug0131/cctu | `shug0131/cctu:4.6.1`<br/>`ghcr.io/cam-ctu/cctu:4.6.1` | [f829f2ed30d8](./cctu_f829f2ed30d8) | 2026-12-01 12:00:13 |
+| 4.6.2 | shug0131/cctu | `shug0131/cctu:4.6.2`<br/>`ghcr.io/cam-ctu/cctu:4.6.2`<br/>`shug0131/cctu:4.6`<br/>`ghcr.io/cam-ctu/cctu:4.6`<br/>`shug0131/cctu:4`<br/>`ghcr.io/cam-ctu/cctu:4`<br/>`shug0131/cctu:latest`<br/>`ghcr.io/cam-ctu/cctu:latest` | [9d6c19da6116](./cctu_9d6c19da6116) | 2026-12-10 16:51:20 |
+| 4.6.1 | shug0131/cctu | `shug0131/cctu:4.6.1`<br/>`ghcr.io/cam-ctu/cctu:4.6.1` | [d8dc3da4e836](./cctu_d8dc3da4e836) | 2026-12-10 16:45:09 |
 | 4.5.3 | shug0131/cctu | `shug0131/cctu:4.5.3`<br/>`ghcr.io/cam-ctu/cctu:4.5.3`<br/>`shug0131/cctu:4.5`<br/>`ghcr.io/cam-ctu/cctu:4.5` | [a8eb557bf723](./cctu_a8eb557bf723) | 2026-06-05 08:36:19 |
 
 </div>
